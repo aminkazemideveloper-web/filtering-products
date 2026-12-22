@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: rgb(96, 100, 75);
+  --color-secondary: rgb(222, 217, 209);
+  --color-danger: oklch(58.6% 0.253 17.585);
+  --color-info: oklch(54.6% 0.245 262.881);
+  --color-warning: oklch(76.9% 0.188 70.08);
+  --color-text: oklch(27.4% 0.006 286.033);
+  --color-text-sub: oklch(70.5% 0.015 286.067);
+
+  --text-xs: clamp(12px, calc(11.16px + 0.21vw), 14px);
+  --text-sm: clamp(14px, calc(13.16px + 0.21vw), 16px);
+  --text-lg: clamp(18px, calc(17.16px + 0.21vw), 20px);
+  --text-2xl: clamp(24px, calc(22.31px + 0.42vw), 28px);
+  --text-4xl: clamp(32px, calc(28.62px + 0.84vw), 40px);
+
+  --shadow-base: 0 0 3px var(--color-primary);
+}
+
+@utility product-image-shadow {
+  box-shadow: 0 2px 10px color-mix(in srgb, var(--color-primary) 20%, white 90%);
+}
+
+html {
+  caret-color: var(--color-primary);
+  accent-color: var(--color-primary);
+}

@@ -1,0 +1,9 @@
+.glow {
+  background: radial-gradient(
+    circle at 50% 50%,
+    color-mix(var(--color-white) 30%, transparent),
+    color-mix(var(--color-white) 10%, transparent)
+  );
+
+  filter: blur(10px);
+}
